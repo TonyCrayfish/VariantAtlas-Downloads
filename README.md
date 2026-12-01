@@ -2,7 +2,7 @@
 
 Analyze paired C. elegans sequencing reads locally, compare suppressors against a background strain, inspect variants, export Excel reports, and make chromosome plots.
 
-**Development version 0.1 (11) is available:** [Download the Mac installer](https://github.com/TonyCrayfish/VariantAtlas-Downloads/releases/latest/download/VariantAtlas-0.1-11-AppleSilicon.dmg). Developer ID signed and notarized by Apple.
+**Development version 0.1 (12) is available:** [Download the Mac app ZIP](https://github.com/TonyCrayfish/VariantAtlas-Downloads/releases/latest/download/VariantAtlas-0.1-12-AppleSilicon.zip). Developer ID signed and notarized by Apple.
 
 ## Requirements
 
@@ -15,9 +15,9 @@ The app includes the WBcel235 reference genome, annotations, Python and analysis
 
 ## Install
 
-1. Download the Apple Silicon `.dmg` from [Releases](https://github.com/TonyCrayfish/VariantAtlas-Downloads/releases).
-2. Open it and drag **Tony Crayfish Variant Atlas** to **Applications**.
-3. Eject the disk image, then open the app from Applications. Keep macOS security protections enabled.
+1. Download **VariantAtlas-0.1-12-AppleSilicon.zip** from [the latest release](https://github.com/TonyCrayfish/VariantAtlas-Downloads/releases/latest).
+2. Double-click the ZIP to extract it, then move **Tony Crayfish Variant Atlas.app** to **Applications**.
+3. Open the app from Applications. Keep macOS security protections enabled. The app is notarized by Apple; this release does not include a DMG installer.
 
 ## Run an analysis
 
@@ -35,7 +35,7 @@ Use **Results → Columns…** to select evidence fields and double-click a vari
 
 Contact **support@tonycrayfish.com** · https://tonycrayfish.com
 
-By Tony Crayfish Productions - Version 0.1 (11), (c) 2026 Marc Pilon, All rights reserved.
+By Tony Crayfish Productions - Version 0.1 (12), (c) 2026 Marc Pilon, All rights reserved.
 The application source repository is private. Bundled third-party tools retain their own licenses; notices and build recipes are included in the app's `Contents/Resources/Licenses` folder. Third-party source materials accompany the release separately. No sequencing data or previous analysis results are included in the download.
 
 ## Open results shared by your instructor
@@ -63,6 +63,10 @@ Reference annotation hashes are checked against the report when recorded. Legacy
 
 The index is built on demand (about 56 MiB for the bundled annotation) in reports/.genome-cache, with a local-cache fallback for read-only folders. It is not included in the installer or sharing ZIP. Reports from prior versions remain readable without conversion.
 
+## New in 0.1 (12): unspliced reference transcripts
+
+Choose **Unspliced reference transcript** in the genome browser's transcript panel to view the full annotated transcript span, including introns, in the gene's 5′→3′ orientation. Exons (including UTRs) are uppercase teal/purple; introns are lowercase amber. Intronic variants are highlighted and **Go to highlighted bases** navigates to them. Copy/Export FASTA includes an unspliced option with letter case preserved. These are reference sequences; altered splicing is not inferred. No additional reference download or reanalysis is needed for existing bundled-reference reports.
+
 ## New in 0.1 (11): sequences and manuscript Methods
 
 - **Materials & Methods** generates an editable manuscript-style paragraph with algorithm citations and a reference list. Missing historical information is flagged. Detailed run records, command appendices and current plot settings are optional; current bookmarks are not presented as historical selection criteria.
@@ -72,7 +76,7 @@ The index is built on demand (about 56 MiB for the bundled annotation) in report
 
 Older analysis reports remain compatible; reanalysis is not required. Custom-reference reports require their matching reference pack. Methods drafts need author review before publication.
 
-## Latest development release: 0.1 (11)
+## Latest development release: 0.1 (12)
 
 This is newer than the historical 1.4 release. Development versions now use 0.1 with increasing build numbers; 1.0 is reserved for a future production release. For a durable student link, share [the latest release page](https://github.com/TonyCrayfish/VariantAtlas-Downloads/releases/latest).
 
