@@ -2,7 +2,7 @@
 
 Analyze paired C. elegans sequencing reads locally, compare suppressors against a background strain, inspect variants, export Excel reports, and make chromosome plots.
 
-**Development version 0.1 (8) is available:** [Download the Mac installer](https://github.com/TonyCrayfish/VariantAtlas-Downloads/releases/latest/download/VariantAtlas-0.1-8-AppleSilicon.dmg). Developer ID signed and notarized by Apple.
+**Development version 0.1 (11) is available:** [Download the Mac installer](https://github.com/TonyCrayfish/VariantAtlas-Downloads/releases/latest/download/VariantAtlas-0.1-11-AppleSilicon.dmg). Developer ID signed and notarized by Apple.
 
 ## Requirements
 
@@ -35,7 +35,7 @@ Use **Results → Columns…** to select evidence fields and double-click a vari
 
 Contact **support@tonycrayfish.com** · https://tonycrayfish.com
 
-By Tony Crayfish Productions - Version 0.1 (8), (c) 2026 Marc Pilon, All rights reserved.
+By Tony Crayfish Productions - Version 0.1 (11), (c) 2026 Marc Pilon, All rights reserved.
 The application source repository is private. Bundled third-party tools retain their own licenses; notices and build recipes are included in the app's `Contents/Resources/Licenses` folder. Third-party source materials accompany the release separately. No sequencing data or previous analysis results are included in the download.
 
 ## Open results shared by your instructor
@@ -63,7 +63,16 @@ Reference annotation hashes are checked against the report when recorded. Legacy
 
 The index is built on demand (about 56 MiB for the bundled annotation) in reports/.genome-cache, with a local-cache fallback for read-only folders. It is not included in the installer or sharing ZIP. Reports from prior versions remain readable without conversion.
 
-## Latest development release: 0.1 (8)
+## New in 0.1 (11): sequences and manuscript Methods
+
+- **Materials & Methods** generates an editable manuscript-style paragraph with algorithm citations and a reference list. Missing historical information is flagged. Detailed run records, command appendices and current plot settings are optional; current bookmarks are not presented as historical selection criteria.
+- **Sequence** shows reference genomic DNA around the selected variant, with highlighted REF bases and Copy/Export FASTA.
+- **Annotated transcript & reference protein** offers transcript selection, joined exons in gene orientation, UTR/CDS labels, alternating exon colors, and coding DNA with one-letter amino acids. Conservative coding substitutions can display a codon/amino-acid change. Complex cases retain reference context without speculative mutant sequences.
+- All sequence panes support **Auto, 30, 60, 90 or 120 bases per row** and a draggable height control. Transcript FASTA menus offer reference transcript, coding DNA and protein, with identifying headers. FASTA preserves sequence, not display colors.
+
+Older analysis reports remain compatible; reanalysis is not required. Custom-reference reports require their matching reference pack. Methods drafts need author review before publication.
+
+## Latest development release: 0.1 (11)
 
 This is newer than the historical 1.4 release. Development versions now use 0.1 with increasing build numbers; 1.0 is reserved for a future production release. For a durable student link, share [the latest release page](https://github.com/TonyCrayfish/VariantAtlas-Downloads/releases/latest).
 
